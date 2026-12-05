@@ -1,0 +1,32 @@
+# Scripts for "Bounded-Curvature Black Holes from a Horizon-Triggered Vacuum Transition"
+
+Reproduction scripts for the preprint by Robert Bujdoso (revision 7). arXiv link: to be added once posted.
+
+## Requirements
+
+Python 3.10 or newer, with numpy, scipy, sympy, mpmath and matplotlib:
+
+    pip install numpy scipy sympy mpmath matplotlib
+
+Run each script from this folder, for example `python3 profiles_ABC.py`.
+
+## Contents
+
+Units: G = c = 1, M = 1 unless stated. K_H = 3/(4M⁴).
+
+| Script | Reproduces |
+| --- | --- |
+| `profiles_ABC.py` | Profiles A, B, C from the parameters in Section 5.1: L, r₋, K_max/K_H, tides, κ₋, squeeze table (5.4), Section 7 values |
+| `profileD_search.py` | Profile D search (Section 5.5). `python3 profileD_search.py <n_q> <seed>`; set `QB=600` for the bound on q used for n_q ≥ 4 |
+| `profileD_params.txt` | Profile D parameters: L, R₁, x₋, q₀…q₃ |
+| `profileD_verify_exact.py` | Exact-rational / 60-digit check of the triple zero, NEC and K_max for Profile D |
+| `profileD_squeeze.py` | Jacobi-equation squeeze for Profile D (Section 5.4 table row D) |
+| `profileD_plot.py` | Figure of Profile D against Profile B |
+| `inner_extremal_conditions.py` | Symbolic f′, f″, f‴ at a horizon (Section 5.5) |
+| `evaporation_fixed_density.py`, `evaporation_curvature_growth.py` | Section 9.1, branch 2 illustrative sequence |
+| `comparison_hayward.py` | Section 9.1 comparison model: extremal mass, temperature, quasi-static time |
+
+## Notes
+- Profiles B and C are evaluated from their published knot values. The original differential-evolution runs that produced them are not reproduced here; `profileD_search.py` uses the same method.
+- Profile D results are best values found, not proven minima (Section 5.5).
+- Last-digit differences from the tables (for example Profile C's tide, 11.6 here against 11.7) come from grid resolution at the knots, where the curvature jumps.
