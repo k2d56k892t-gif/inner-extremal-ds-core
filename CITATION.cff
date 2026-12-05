@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use these scripts, please cite the paper below and this repository."
+title: "Reproduction scripts for Bounded-Curvature Black Holes from a Horizon-Triggered Vacuum Transition"
+type: software
+authors:
+  - family-names: Bujdoso
+    given-names: Robert
+version: "rev7"
+date-released: 2026-12-04
+license: MIT
+repository-code: "https://github.com/k2d56k892t-gif/inner-extremal-ds-core"
+keywords:
+  - general relativity
+  - regular black holes
+  - inner-extremal horizon
+  - de Sitter core
+preferred-citation:
+  type: article
+  title: "Bounded-Curvature Black Holes from a Horizon-Triggered Vacuum Transition"
+  authors:
+    - family-names: Bujdoso
+      given-names: Robert
+  status: preprint
+  year: 2026
