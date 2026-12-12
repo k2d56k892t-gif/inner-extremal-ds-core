@@ -1,6 +1,6 @@
 # Scripts for "Bounded-Curvature Black Holes from a Horizon-Triggered Vacuum Transition"
 
-Reproduction scripts for the preprint by Robert Bujdoso (revision 7). arXiv link: to be added once posted.
+Reproduction scripts for the preprint by Robert Bujdoso (revision 8). arXiv link: to be added once posted.
 
 ## Requirements
 
@@ -21,6 +21,7 @@ Units: G = c = 1, M = 1 unless stated. K_H = 3/(4M⁴).
 | `profileD_params.txt` | Profile D parameters: L, R₁, x₋, q₀…q₃ |
 | `profileD_verify_exact.py` | Exact-rational / 60-digit check of the triple zero, NEC and K_max for Profile D |
 | `profileD_squeeze.py` | Jacobi-equation squeeze for Profile D (Section 5.4 table row D) |
+| `profileD_tide.py` | Profile D largest radial tide (Sections 5.5 and 7): 9.0 × horizon, 9.8 × 10⁻³ m/s² for Sgr A* |
 | `profileD_plot.py` | Figure of Profile D against Profile B |
 | `inner_extremal_conditions.py` | Symbolic f′, f″, f‴ at a horizon (Section 5.5) |
 | `evaporation_fixed_density.py`, `evaporation_curvature_growth.py` | Section 9.1, branch 2 illustrative sequence |
