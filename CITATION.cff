@@ -5,8 +5,8 @@ type: software
 authors:
   - family-names: Bujdoso
     given-names: Robert
-version: "rev7"
-date-released: 2026-12-04
+version: "rev8"
+date-released: 2026-12-12
 license: MIT
 repository-code: "https://github.com/k2d56k892t-gif/inner-extremal-ds-core"
 keywords:
