@@ -17,6 +17,7 @@ Units: G = c = 1, M = 1 unless stated. K_H = 3/(4M⁴).
 | Script | Reproduces |
 | --- | --- |
 | `profiles_ABC.py` | Profiles A, B, C from the parameters in Section 5.1: L, r₋, K_max/K_H, tides, κ₋, squeeze table (5.4), Section 7 values |
+| `profileA_family.py` | Profile A's smoothstep family (Section 5.1): K_max at other R₁, the minimum over R₁ (0.71M, 18.04 K_H), and δ = 0.05 and 0.1 |
 | `profileD_search.py` | Profile D search (Section 5.5). `python3 profileD_search.py <n_q> <seed>`; set `QB=600` for the bound on q used for n_q ≥ 3 |
 | `profileD_params.txt` | Profile D parameters: L, R₁, x₋, q₀…q₃ |
 | `profileD_verify_exact.py` | Exact-rational / 60-digit check of the triple zero, NEC and K_max for Profile D |
@@ -28,6 +29,6 @@ Units: G = c = 1, M = 1 unless stated. K_H = 3/(4M⁴).
 | `hayward_remnant.py` | Sections 8 and 9.1 Hayward remnant check: Planck-density core, extremal mass, temperature, evaporation time from 1.5 M* to 1.0001 M* |
 
 ## Notes
-- Profiles B and C are evaluated from their published knot values. The original differential-evolution runs that produced them are not reproduced here; `profileD_search.py` uses the same method.
+- Profiles B and C are evaluated from their published knot values. The original differential-evolution runs that produced them, including Profile C's power-law and ten-knot runs (Section 5.2), are not reproduced here; `profileD_search.py` uses the same method.
 - Profile D results are best values found, not proven minima (Section 5.5).
-- Last-digit differences from the tables (for example Profile C's tide, 11.6 here against 11.7) come from grid resolution at the knots, where the curvature jumps.
+- At the knots of Profiles B and C, ρ′ and so K and the radial tide jump. The scripts evaluate both one-sided values exactly, and the tables quote the larger one.
