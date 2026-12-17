@@ -17,7 +17,7 @@ Units: G = c = 1, M = 1 unless stated. K_H = 3/(4M⁴).
 | Script | Reproduces |
 | --- | --- |
 | `profiles_ABC.py` | Profiles A, B, C from the parameters in Section 5.1: L, r₋, K_max/K_H, tides, κ₋, squeeze table (5.4), Section 7 values |
-| `profileD_search.py` | Profile D search (Section 5.5). `python3 profileD_search.py <n_q> <seed>`; set `QB=600` for the bound on q used for n_q ≥ 4 |
+| `profileD_search.py` | Profile D search (Section 5.5). `python3 profileD_search.py <n_q> <seed>`; set `QB=600` for the bound on q used for n_q ≥ 3 |
 | `profileD_params.txt` | Profile D parameters: L, R₁, x₋, q₀…q₃ |
 | `profileD_verify_exact.py` | Exact-rational / 60-digit check of the triple zero, NEC and K_max for Profile D |
 | `profileD_squeeze.py` | Jacobi-equation squeeze for Profile D (Section 5.4 table row D) |
