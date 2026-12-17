@@ -1,4 +1,4 @@
-# Scripts for "Bounded-Curvature Black Holes from a Horizon-Triggered Vacuum Transition"
+# Scripts for "Bounded-Curvature Black Holes from Threshold-Triggered Vacuum Transitions"
 
 Reproduction scripts for the preprint by Robert Bujdoso (revision 8). arXiv link: to be added once posted.
 
@@ -25,7 +25,7 @@ Units: G = c = 1, M = 1 unless stated. K_H = 3/(4M⁴).
 | `profileD_plot.py` | Figure of Profile D against Profile B |
 | `inner_extremal_conditions.py` | Symbolic f′, f″, f‴ at a horizon (Section 5.5) |
 | `evaporation_fixed_density.py`, `evaporation_curvature_growth.py` | Section 9.1, branch 2 illustrative sequence |
-| `comparison_hayward.py` | Section 9.1 comparison model: extremal mass, temperature, quasi-static time |
+| `hayward_remnant.py` | Sections 8 and 9.1 Hayward remnant check: Planck-density core, extremal mass, temperature, evaporation time from 1.5 M* to 1.0001 M* |
 
 ## Notes
 - Profiles B and C are evaluated from their published knot values. The original differential-evolution runs that produced them are not reproduced here; `profileD_search.py` uses the same method.

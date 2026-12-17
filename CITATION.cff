@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use these scripts, please cite the paper below and this repository."
-title: "Reproduction scripts for Bounded-Curvature Black Holes from a Horizon-Triggered Vacuum Transition"
+title: "Reproduction scripts for Bounded-Curvature Black Holes from Threshold-Triggered Vacuum Transitions"
 type: software
 authors:
   - family-names: Bujdoso
@@ -16,7 +16,7 @@ keywords:
   - de Sitter core
 preferred-citation:
   type: article
-  title: "Bounded-Curvature Black Holes from a Horizon-Triggered Vacuum Transition"
+  title: "Bounded-Curvature Black Holes from Threshold-Triggered Vacuum Transitions"
   authors:
     - family-names: Bujdoso
       given-names: Robert
