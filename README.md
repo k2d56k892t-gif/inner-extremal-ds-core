@@ -1,6 +1,6 @@
 # Scripts for "Bounded-Curvature Black Holes from Threshold-Triggered Vacuum Transitions"
 
-Reproduction scripts for the preprint by Robert Bujdoso (revision 8). arXiv link: to be added once posted.
+Reproduction scripts for the preprint by Robert Bujdoso (revision 9). arXiv link: to be added once posted.
 
 ## Requirements
 
