@@ -7,11 +7,16 @@ S=lambda x:6*x**5-15*x**4+10*x**3
 gA=lambda x:1-S(x)
 kB=[1,0.9273,0.7827,0.5881,0.4482,0.2825,0.1331,0]
 gB=lambda x:np.interp(x,np.linspace(0,1,8),kB)
+gB.knots=np.linspace(0,1,8)[1:-1]   # interior knots, where g' jumps
+def layer(g,R1,R2,rr):
+    # integral of g(x(s)) s^2 from R1 to rr; telling quad where the knots are avoids roundoff warnings at the kinks
+    W=R2-R1; pts=[R1+W*t for t in getattr(g,'knots',[]) if R1+W*t<rr]
+    return quad(lambda s:g((s-R1)/W)*s*s,R1,rr,points=pts or None,limit=200)[0]
 def mass_fn(rho,R1,R2,g):
     def m(r):
         if r<=R1: return 4*np.pi*rho*r**3/3
         rr=min(r,R2)
-        return 4*np.pi*rho*R1**3/3+4*np.pi*rho*quad(lambda s:g((s-R1)/(R2-R1))*s*s,R1,rr,limit=200)[0]
+        return 4*np.pi*rho*R1**3/3+4*np.pi*rho*layer(g,R1,R2,rr)
     return m
 def setup(M,rho,g,R2fac=1.98):
     R2=R2fac*M
@@ -30,7 +35,7 @@ def analyse(M,rho,g):
     return R1,R2,rm,rp,kp
 for name,g,R1_0 in [("A",gA,0.7),("B",gB,1.006)]:
     # formation: R2=1.98, R1=R1_0, rho fixed by m(R2)=1
-    rho=1/(4*np.pi*(R1_0**3/3+quad(lambda s:g((s-R1_0)/(1.98-R1_0))*s*s,R1_0,1.98)[0]))
+    rho=1/(4*np.pi*(R1_0**3/3+layer(g,R1_0,1.98,1.98)))
     L0=np.sqrt(3/(8*np.pi*rho)); print(f"Profile {name}: rho_v={rho:.4f}, L0={L0:.3f}, bound M>=L0/2={L0/2:.3f}")
     for M in [1,0.95,0.9,0.85,0.8,0.75,0.72,0.7,0.68,0.66,0.64,0.62,0.6,0.58]:
         a=analyse(M,rho,g)
