@@ -29,7 +29,7 @@ horizon = 0.25*C**2/M_m**2*2.0
 print(f"Profile D: largest radial tide = {tide:.1f} x horizon value ({tide:.3f}), at r = {r_peak:.3f}M "
       f"(core {1/L**2/0.25:.2f}, r- = {rm:.3f}M)")
 print(f"Sgr A*, 2 m body: horizon tide {horizon:.3e} m/s^2")
-print(f"   largest tide with the rounded horizon tide 1.1e-3 m/s^2 (Section 7 table): {tide*1.1e-3:.1e} m/s^2")
-print(f"   largest tide with the unrounded horizon tide: {tide*horizon:.2e} m/s^2")
-# Tides scale as 1/M^2, so the largest tide falls to 10 g at M = 4.3e6 Msun * sqrt(largest tide at Sgr A* / 10 g)
-print(f"   10 g mass {4.3e6*np.sqrt(horizon*tide/(10*9.80665)):.1e} Msun")
+print(f"   largest radial tide (Section 7 table): {tide*horizon:.1e} m/s^2 ({tide*horizon:.3e})")
+# Tides scale as 1/M^2, so the largest tide falls to the 100 m/s^2 (about 10 g) threshold of Section 7
+# at M = 4.3e6 Msun * sqrt(largest tide at Sgr A* / 100 m/s^2)
+print(f"   10 g mass {4.3e6*np.sqrt(horizon*tide/100.0):.1e} Msun")

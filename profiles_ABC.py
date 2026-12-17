@@ -14,7 +14,7 @@ PROFILES = {
 GM_SGR = 4.3e6 * 4.925491e-6       # GM/c^3 of Sgr A* in seconds
 C_LIGHT = 299792458.0
 HORIZON_TIDE = 0.25*C_LIGHT**2/(GM_SGR*C_LIGHT)**2*2.0   # radial tide at r = 2M on a 2 m body at Sgr A*, m/s^2
-TEN_G = 10*9.80665                 # m/s^2
+TEN_G = 100.0                      # illustrative survival threshold, 100 m/s^2 (about 10 g), as in Section 7
 KH = 0.75                          # Schwarzschild Kretschmann at r = 2M
 
 def make(p):
@@ -70,6 +70,7 @@ def analyse(name, p):
     print(f"   exact dv*M/xi_H={-(kp+km):.3f} (Jacobi {v1-kp:.3f}) -> {abs(v1-kp)*conv:.1f} cm/s; inward rate at r- {abs(v1)*conv:.1f} cm/s; "
           f"released at rest {abs(v2)*conv:.1f} cm/s, length {xi2:.2f} xi_H; proper time {tau:.2f} M = {tau*GM_SGR:.0f} s; "
           f"10 g mass {4.3e6*np.sqrt(HORIZON_TIDE*tide/TEN_G):.1e} Msun")
+    print(f"   Sgr A*, 2 m body: largest radial tide {HORIZON_TIDE*tide:.1e} m/s^2 (horizon tide {HORIZON_TIDE:.3e} m/s^2)")
 
 if __name__ == "__main__":
     for k, p in PROFILES.items(): analyse(k, p)
