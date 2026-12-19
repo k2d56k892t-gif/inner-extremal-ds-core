@@ -27,6 +27,7 @@ Units: G = c = 1, M = 1 unless stated. K_H = 3/(4M⁴).
 | `inner_extremal_conditions.py` | Symbolic f′, f″, f‴ at a horizon (Section 5.5) |
 | `evaporation_fixed_density.py`, `evaporation_curvature_growth.py` | Section 9.1, branch 2 illustrative sequence |
 | `hayward_remnant.py` | Sections 8 and 9.1 Hayward remnant check: Planck-density core, extremal mass, temperature, evaporation time from 1.5 M* to 1.0001 M* |
+| `ovalle_comparison.py` | Section 1.1 comparison: K_max/K_H of the regular Schwarzschild interiors of Ovalle and of Casadio, Kamenshchik and Ovalle (lowest 14.75 K_H and about 11.6 K_H), and a check of their weak energy condition |
 
 ## Notes
 - Profiles B and C are evaluated from their published knot values. The original differential-evolution runs that produced them, including Profile C's power-law and ten-knot runs (Section 5.2), are not reproduced here; `profileD_search.py` uses the same method.
